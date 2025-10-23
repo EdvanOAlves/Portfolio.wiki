@@ -2,17 +2,10 @@
 
 ## Histórico de Versão
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Versão | Data | Encarregado | Observações
--- | -- | -- | --
-v0.1 | 16/10/2025 | Edvan Alves | Criação de documento inicial
-v0.2 | 23/10/2025 | Edvan Alves | Revisão do documento
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Versão | Data | Encarregado | Observações |
+|--|--|--|--|
+| v0.1 | 16/10/2025 | Edvan Alves | Criação de documento inicial |
+| v0.2 | 23/10/2025 | Edvan Alves | Revisão do documento |
 
 Objetivo SMART e Patrocinador
 
@@ -60,42 +53,26 @@ O projeto justifica-se pela necessidade de reunir e apresentar de forma organiza
 ## 4.0 Planejamento do Projeto
 ### 4.1 Abordagem
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Fase | Abordagem
--- | --
-Iniciação | Criação do repositório no GitHub Pages e configuração do ambiente de desenvolvimento.
-Planejamento | Elaboração da TAP, definição das issues, milestones e prazos no GitHub Projects.
-Desenvolvimento | Montagem da página portfólio com base nas definições anteriores, incluindo estrutura, layout e conteúdo.
-Publicação | Realização do deploy no GitHub Pages e verificação do funcionamento da página.
-Aperfeiçoamento Contínuo | Ajustes, melhorias visuais e técnicas, atualização do conteúdo e manutenção do projeto ao longo do tempo.
+| Fase | Abordagem |
+|:--|:--|
+| Iniciação | Criação do repositório no GitHub Pages e configuração do ambiente de desenvolvimento. |
+| Planejamento | Elaboração da TAP, definição das issues, milestones e prazos no GitHub Projects. |
+| Desenvolvimento | Montagem da página portfólio com base nas definições anteriores, incluindo estrutura, layout e conteúdo. |
+| Publicação | Realização do deploy no GitHub Pages e verificação do funcionamento da página. |
+| Aperfeiçoamento Contínuo | Ajustes, melhorias visuais e técnicas, atualização do conteúdo e manutenção do projeto ao longo do tempo. |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 ### 4.2 Cronograma
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 Semana | Etapa / Atividade | Descrição | Entregável Principal
 -- | -- | -- | --
 1 | Iniciação e Planejamento | Criação do repositório no GitHub Pages, configuração inicial e elaboração da TAP. Definição das issues, milestones e prazos no GitHub Projects. | Repositório configurado, TAP concluída e quadro de tarefas organizado.
 2 | Desenvolvimento | Montagem da página portfólio com estrutura, conteúdo e design definidos. Testes e revisões iniciais. | Primeira versão funcional da página.
 3 | Publicação e Aperfeiçoamento | Deploy final no GitHub Pages, revisão geral e ajustes visuais e técnicos. | Página publicada e revisada, versão final disponível publicamente.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
 ### 4.3 Planejamento Financeiro
 O projeto será desenvolvido por um desenvolvedor júnior, com carga total estimada de 12 horas de trabalho distribuídas ao longo de três semanas. Os custos foram calculados considerando o valor médio da hora técnica de um desenvolvedor júnior e eventuais recursos auxiliares utilizados no processo.
 
-<html>
-<body>
-<!--StartFragment-->
 Recurso / Item | Descrição | Quantidade / Tempo | Custo Unitário (R$) | Custo Total (R$)
 -- | -- | -- | -- | --
 Mão de obra – Desenvolvedor Júnior | Planejamento, desenvolvimento, testes e publicação | 12 horas | 15,25 | 183,00
@@ -104,9 +81,6 @@ Recursos de design e utilitários | Ícones, imagens e fontes livres de uso come
 Conectividade e energia | Custos indiretos de internet e energia elétrica durante o desenvolvimento | 12 horas | 2,00 | 24,00
 Total Estimado |   |   |   | R$ 207,00
 
-<!--EndFragment-->
-</body>
-</html>
 
 O custo total estimado do projeto é de R$ 207,00, considerando 12 horas de trabalho de um desenvolvedor júnior a R$ 15,25 por hora e custos indiretos mínimos. O investimento concentra-se na mão de obra, já que as ferramentas utilizadas (GitHub Pages, Projects e Wiki) são gratuitas.
 
