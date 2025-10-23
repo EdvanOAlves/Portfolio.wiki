@@ -9,15 +9,15 @@
 
 Objetivo SMART e Patrocinador
 
-## 1.0 Resumo Executivo
-1. [Resumo Executivo](#10-resumo-executivo)
-2. [Definição do Projeto (Visão, Objetivo e Entregáveis)](#20-definicao-do-projeto)
-3. [Organização do Projeto (Equipe do Projeto)](#30-organizacao-do-projeto)
-4. [Planejamento do Projeto (Abordagem, Cronograma, Financeiro)](#40-planejamento-do-projeto)
-5. [Considerações do Projeto (Riscos, Suposições e Restrições)](#50-consideracoes-do-projeto)
-6. [Referências](#60-referencias)
+## 1 Resumo Executivo
+1. [Resumo Executivo](#1-resumo-executivo)
+2. [Definição do Projeto (Visão, Objetivo e Entregáveis)](#2-definicao-do-projeto)
+3. [Organização do Projeto (Equipe do Projeto)](#3-organizacao-do-projeto)
+4. [Planejamento do Projeto (Abordagem, Cronograma, Financeiro)](#4-planejamento-do-projeto)
+5. [Considerações do Projeto (Riscos, Suposições e Restrições)](#5-consideracoes-do-projeto)
+6. [Referências](#6-referencias)
 
-## 2.0 Definição do Projeto
+## 2 Definição do Projeto
 ### 2.1 Objetivo
 Criação de uma página portfólio profissional de apresentação, utilizando do GitHub Projects e Wiki para documentação, planejamento e organização
 
@@ -42,7 +42,7 @@ O projeto justifica-se pela necessidade de reunir e apresentar de forma organiza
 * Adotar Github Projects para organização do projeto (Lista de tarefas e cronograma)
 * Responsividade
 
-## 3.0 Organização do Projeto
+## 3 Organização do Projeto
 ### 3.1 Equipe do Projeto
 
 - **Gerente do Projeto:** Edvan Alves
@@ -50,7 +50,7 @@ O projeto justifica-se pela necessidade de reunir e apresentar de forma organiza
 - **Desenvolvedor Front-End:** Edvan Alves
 - **Patrocinador:** Yuri Komuta
 
-## 4.0 Planejamento do Projeto
+## 4 Planejamento do Projeto
 ### 4.1 Abordagem
 
 | Fase | Abordagem |
@@ -62,7 +62,7 @@ O projeto justifica-se pela necessidade de reunir e apresentar de forma organiza
 | Aperfeiçoamento Contínuo | Ajustes, melhorias visuais e técnicas, atualização do conteúdo e manutenção do projeto ao longo do tempo. |
 
 
-### 4.2 Cronograma
+### 4 Cronograma
 
 Semana | Etapa / Atividade | Descrição | Entregável Principal
 -- | -- | -- | --
@@ -84,7 +84,7 @@ Total Estimado |   |   |   | R$ 207,00
 
 O custo total estimado do projeto é de R$ 207,00, considerando 12 horas de trabalho de um desenvolvedor júnior a R$ 15,25 por hora e custos indiretos mínimos. O investimento concentra-se na mão de obra, já que as ferramentas utilizadas (GitHub Pages, Projects e Wiki) são gratuitas.
 
-## 5.0 Considerações do Projeto
+## 5 Considerações do Projeto
 ### 5.1 Riscos e Mitigações
 
 * Prazo apertado para concepção
@@ -101,7 +101,7 @@ O custo total estimado do projeto é de R$ 207,00, considerando 12 horas de trab
 - Alinhar toda a produção com a documentação da TAP;
 
 
-## 6.0 Referências
+## 6 Referências
 
 [Referência TAP](https://github.com/UnBArqDsw/2020.1_G10_QRodizio/blob/a72ff515e22a434966f05af449aeb0118a2879dc/README.md)
 [Referência Portfolio](https://www.google.com/search?q=porfolio+front+end+%28Brincadeira+eu+ainda+n%C3%A3o+tenho+nada+pra+colocar+aqui%29&sca_esv=4acfbdfe9e621853&rlz=1C1SQJL_pt-BRBR1173BR1173&udm=2&biw=1280&bih=551&sxsrf=AE3TifN8tb9ym7Leu3H0Y1XdYHu_SxohiQ%3A1761220101074&ei=BRb6aMGmBILv1sQPorXLyQQ&ved=0ahUKEwiBvfuToLqQAxWCt5UCHaLaMkkQ4dUDCBI&uact=5&oq=porfolio+front+end+%28Brincadeira+eu+ainda+n%C3%A3o+tenho+nada+pra+colocar+aqui%29&gs_lp=Egtnd3Mtd2l6LWltZyJKcG9yZm9saW8gZnJvbnQgZW5kIChCcmluY2FkZWlyYSBldSBhaW5kYSBuw6NvIHRlbmhvIG5hZGEgcHJhIGNvbG9jYXIgYXF1aSlIxY0BUABYhoUBcAF4AJABAZgB0wugAalnqgEQMC41Mi40LjIuMS4xLjEuMrgBA8gBAPgBAZgCDaACgy_CAgoQABiABBhDGIoFwgINEAAYgAQYsQMYQxiKBcICDBAAGIAEGEMYigUYCsICCxAAGIAEGLEDGIMBwgIIEAAYgAQYsQPCAgUQABiABMICChAAGIAEGLEDGArCAgcQABiABBgKwgINEAAYgAQYsQMYgwEYCsICCRAAGIAEGBMYCpgDAJIHDzAuNi4xLjEuMS4xLjEuMqAH_1eyBw8wLjYuMS4xLjEuMS4xLjK4B4MvwgcGMC4xMS4yyAcd&sclient=gws-wiz-img)
