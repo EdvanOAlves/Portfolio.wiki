@@ -10,12 +10,12 @@
 Objetivo SMART e Patrocinador
 
 ## 1 Resumo Executivo
-1. [Resumo Executivo](#1-resumo-executivo)
-2. [Definição do Projeto (Visão, Objetivo e Entregáveis)](#2-definicao-do-projeto)
-3. [Organização do Projeto (Equipe do Projeto)](#3-organizacao-do-projeto)
-4. [Planejamento do Projeto (Abordagem, Cronograma, Financeiro)](#4-planejamento-do-projeto)
-5. [Considerações do Projeto (Riscos, Suposições e Restrições)](#5-consideracoes-do-projeto)
-6. [Referências](#6-referencias)
+1. Resumo Executivo(#1-resumo-executivo)
+2. Definição do Projeto (Visão, Objetivo e Entregáveis)
+3. Organização do Projeto (Equipe do Projeto)
+4. Planejamento do Projeto (Abordagem, Cronograma, Financeiro)
+5. Considerações do Projeto (Riscos, Suposições e Restrições)
+6. Referências
 
 ## 2 Definição do Projeto
 ### 2.1 Objetivo
@@ -103,7 +103,7 @@ O custo total estimado do projeto é de R$ 207,00, considerando 12 horas de trab
 
 ## 6 Referências
 
-[Referência TAP](https://github.com/UnBArqDsw/2020.1_G10_QRodizio/blob/a72ff515e22a434966f05af449aeb0118a2879dc/README.md)
+[Referência TAP](https://github.com/UnBArqDsw/2020.1_G10_QRodizio/blob/a72ff515e22a434966f05af449aeb0118a2879dc/docs/termo_de_abertura.md)
 [Referência Portfolio](https://www.google.com/search?q=porfolio+front+end+%28Brincadeira+eu+ainda+n%C3%A3o+tenho+nada+pra+colocar+aqui%29&sca_esv=4acfbdfe9e621853&rlz=1C1SQJL_pt-BRBR1173BR1173&udm=2&biw=1280&bih=551&sxsrf=AE3TifN8tb9ym7Leu3H0Y1XdYHu_SxohiQ%3A1761220101074&ei=BRb6aMGmBILv1sQPorXLyQQ&ved=0ahUKEwiBvfuToLqQAxWCt5UCHaLaMkkQ4dUDCBI&uact=5&oq=porfolio+front+end+%28Brincadeira+eu+ainda+n%C3%A3o+tenho+nada+pra+colocar+aqui%29&gs_lp=Egtnd3Mtd2l6LWltZyJKcG9yZm9saW8gZnJvbnQgZW5kIChCcmluY2FkZWlyYSBldSBhaW5kYSBuw6NvIHRlbmhvIG5hZGEgcHJhIGNvbG9jYXIgYXF1aSlIxY0BUABYhoUBcAF4AJABAZgB0wugAalnqgEQMC41Mi40LjIuMS4xLjEuMrgBA8gBAPgBAZgCDaACgy_CAgoQABiABBhDGIoFwgINEAAYgAQYsQMYQxiKBcICDBAAGIAEGEMYigUYCsICCxAAGIAEGLEDGIMBwgIIEAAYgAQYsQPCAgUQABiABMICChAAGIAEGLEDGArCAgcQABiABBgKwgINEAAYgAQYsQMYgwEYCsICCRAAGIAEGBMYCpgDAJIHDzAuNi4xLjEuMS4xLjEuMqAH_1eyBw8wLjYuMS4xLjEuMS4xLjK4B4MvwgcGMC4xMS4yyAcd&sclient=gws-wiz-img)
 
 
