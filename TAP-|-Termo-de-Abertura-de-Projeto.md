@@ -10,7 +10,7 @@
 Objetivo SMART e Patrocinador
 
 ## 1 Resumo Executivo
-1. Resumo Executivo(#1-resumo-executivo)
+1. Resumo Executivo
 2. Definição do Projeto (Visão, Objetivo e Entregáveis)
 3. Organização do Projeto (Equipe do Projeto)
 4. Planejamento do Projeto (Abordagem, Cronograma, Financeiro)
