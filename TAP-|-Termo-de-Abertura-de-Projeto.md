@@ -6,6 +6,7 @@
 |--|--|--|--|
 | v0.1 | 16/10/2025 | Edvan Alves | Criação de documento inicial |
 | v0.2 | 23/10/2025 | Edvan Alves | Revisão do documento |
+| v0.3 | 29/10/2025 | Edvan Alves | Inclusão de protótipo |
 
 Objetivo SMART e Patrocinador
 
@@ -29,6 +30,7 @@ O projeto justifica-se pela necessidade de reunir e apresentar de forma organiza
 - Wiki (TAP)
 - Criar Projeto
 - Criar as Issues e Milestones 
+- Criar o protótipo Figma
 - Criar o HTML/Markdown
 - Deploy Github Pages
 
@@ -62,12 +64,12 @@ O projeto justifica-se pela necessidade de reunir e apresentar de forma organiza
 | Aperfeiçoamento Contínuo | Ajustes, melhorias visuais e técnicas, atualização do conteúdo e manutenção do projeto ao longo do tempo. |
 
 
-### 4 Cronograma
+### 4.2 Cronograma
 
 Semana | Etapa / Atividade | Descrição | Entregável Principal
 -- | -- | -- | --
 1 | Iniciação e Planejamento | Criação do repositório no GitHub Pages, configuração inicial e elaboração da TAP. Definição das issues, milestones e prazos no GitHub Projects. | Repositório configurado, TAP concluída e quadro de tarefas organizado.
-2 | Desenvolvimento | Montagem da página portfólio com estrutura, conteúdo e design definidos. Testes e revisões iniciais. | Primeira versão funcional da página.
+2 | Desenvolvimento | Montagem da página portfólio, definir design, montagem de estrutura e conteúdo. Testes e revisões iniciais. | Primeira versão funcional da página.
 3 | Publicação e Aperfeiçoamento | Deploy final no GitHub Pages, revisão geral e ajustes visuais e técnicos. | Página publicada e revisada, versão final disponível publicamente.
 
 ### 4.3 Planejamento Financeiro
@@ -88,7 +90,7 @@ O custo total estimado do projeto é de R$ 207,00, considerando 12 horas de trab
 ### 5.1 Riscos e Mitigações
 
 * Prazo apertado para concepção
-**Solução:** Estudar projetos de portfolio front-end já existentes para inspiração
+**Solução:** Estudar projetos de portfólio front-end já existentes para inspiração
 * Uso de metodologia nova, riscos de atrasos na documentação
 **Solução:** Utilizar de materiais referência para entendimento da estrutura da TAP
 
